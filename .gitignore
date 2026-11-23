@@ -17,7 +17,5 @@ dashboard/.env.local
 .DS_Store
 Thumbs.db
 .idea/
-.env
 .env.example
-.env.local
-.env.production
+config.bat
