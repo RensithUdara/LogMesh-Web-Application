@@ -18,6 +18,4 @@ dashboard/.env.local
 Thumbs.db
 .idea/
 .env.example
-.env
-.env.local
-.env.production
+config.bat
